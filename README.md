@@ -2,9 +2,9 @@
 
 ## Overview
 
-This project analyzes supply chain operations using Python, SQL, and Streamlit to identify operational inefficiencies, inventory risks, supplier performance issues, and revenue opportunities.
+This project analyzes supply chain operations using Python, SQL, and Power BI to identify operational inefficiencies, inventory risks, supplier performance issues, and revenue opportunities.
 
-The project follows an end-to-end analytics workflow, including data cleaning, exploratory data analysis (EDA), SQL-based business analysis, and the development of an interactive Streamlit dashboard.
+The project follows an end-to-end analytics workflow, including data cleaning, exploratory data analysis (EDA), SQL-based business analysis, and the development of an interactive Power BI dashboard.
 
 ---
 
@@ -67,8 +67,7 @@ The dataset contains **9,000 supply chain transactions** and includes:
 
 ### Dashboard
 
-* Streamlit
-* Plotly
+* Power BI
 
 ---
 
@@ -85,7 +84,7 @@ Business Analysis
     ↓
 SQL Analysis
     ↓
-Interactive Streamlit Dashboard
+Interactive Power BI Dashboard
     ↓
 Business Recommendations
 ```
@@ -190,20 +189,17 @@ Implemented multiple business-focused SQL queries, including:
 
 ### Dataset Analysis
 
-![Dashboard](assets/dashboard1.png)
+![Dashboard](assets/dash1.png)
 
 
-![Dashboard](assets/dashboard2.png)
+![Dashboard](assets/dash2.png)
 
 
-![Dashboard](assets/dashboard3.png)
+![Dashboard](assets/dash3.png)
 
 
-![Dashboard](assets/dashboard4.png)
+![Dashboard](assets/dash4.png)
 
-![Dashboard](assets/dashboard5.png)
-
-![Dashboard](assets/dashboard6.png)
 --------------------------------------------------------------------------
 
 ## Project Structure
@@ -223,12 +219,13 @@ Supply_Chain_Analysis/
 ├── sql/
 │   ├── business_queries.sql
 │   └── schema.sql
+├── dashboard/
+│   └── supply_chain.pbix
 ├── reports/
 │   ├── sql_business_insights.pdf
 │
 ├── .gitignore
 ├── .env
-├── app.py
 ├── requirements.txt
 └── README.md
 ```
@@ -252,10 +249,10 @@ Install dependencies:
 pip install -r requirements.txt
 ```
 
-Run the Streamlit dashboard:
+Run the Power BI dashboard:
 
-```bash
-streamlit run app.py
+```
+Install Microsoft Power BI
 ```
 
 ---
